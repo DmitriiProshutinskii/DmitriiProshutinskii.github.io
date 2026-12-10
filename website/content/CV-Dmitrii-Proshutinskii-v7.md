@@ -1,6 +1,6 @@
 # Dmitrii Proshutinskii
 
-**AI Product Engineer | Agentic systems · RAG · LLM evals**
+**AI Engineer | LLM applications · RAG · AI agents · LLM evals**
 
 Tbilisi, Georgia | Open to relocation to Dubai or Spain, and to remote work
 
@@ -8,7 +8,7 @@ koptehe+job@gmail.com | [linkedin.com/in/koptehe](https://www.linkedin.com/in/ko
 
 ## Summary
 
-AI Product Engineer with 8 years in software engineering. I build AI-native products end to end: agent harnesses, RAG pipelines and LLM features wired into production systems and held to measurable quality with evals, guardrails and observability. I own the full loop, from problem discovery with stakeholders and rapid prototyping to production rollout with attention to reliability, latency and cost. Background in senior mobile engineering at scale and Applied Mathematics & Physics at MIPT.
+AI Engineer with 8 years in software engineering. I build AI-native products end to end: agent harnesses, RAG pipelines and LLM features wired into production systems and held to measurable quality with evals, guardrails and observability. I own the full loop, from problem discovery with stakeholders and rapid prototyping to production rollout with attention to reliability, latency and cost. Background in senior mobile engineering at scale and Applied Mathematics & Physics at MIPT.
 
 ## Experience
 
